@@ -1,0 +1,12 @@
+{
+  "name": "Stock AI",
+  "description": "Redmi Note 14 AI assistant with friendly buddy voice messenger, permission-based camera vision, complete study hub, live world knowledge, and phone access controls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
